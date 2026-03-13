@@ -1,0 +1,2 @@
+# face_recognition_attendance
+用Qt5在Windows上开发的人脸识别考勤系统

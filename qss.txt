@@ -1,0 +1,330 @@
+QMainWindow
+{
+	border-image: url(:/pics/engage_kiss_best.png) 1;
+}
+
+QPushButton#pushButton_attendance
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_attendance:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_attendance_setting
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_attendance_setting:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_user
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_user:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_system_setting
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_system_setting:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QLabel#label_time
+{
+	color: rgb(0, 255, 255);
+}
+
+QLabel#label_usr
+{
+	color: rgb(0, 255, 255);
+}
+
+QPushButton#pushButton_clock_in
+{
+	color: rgb(255, 85, 127);
+	border-image: url(:/pics/genshin_morning.png);
+}
+
+QPushButton#pushButton_clock_out
+{
+	color: rgb(255, 85, 127);
+	border-image: url(:/pics/genshin_afternoon.png);
+}
+
+QLabel#label_face
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_feature
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_id
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_name
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QPushButton#pushButton_information_entry
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_entry:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_deletion
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_deletion:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_update
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_update:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_inquiry
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_information_inquiry:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QLabel#label_attendance_setting_id
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_attendance_setting_date
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_attendance_setting_arrive_time
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QLabel#label_attendance_setting_leave_time
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QPushButton#pushButton_att_query
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_query:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_change
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_change:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_late
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_late:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_early
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_early:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_absenteeism
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_att_absenteeism:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QLabel#label_system_setting_time
+{
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+}
+
+QPushButton#pushButton_system_setting_arrive_standard
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_system_setting_arrive_standard:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_system_setting_leave_standard
+{
+	font: 12pt "Segoe Print";
+	color: rgb(255, 85, 127);
+	background-color: rgb(0, 255, 255);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_system_setting_leave_standard:pressed
+{
+	font: 12pt "Segoe Print";
+	color: rgb(0, 255, 255);
+	background-color: rgb(255, 85, 127);
+	border-radius:12px;
+}
+
+QPushButton#pushButton_youngster
+{
+	border-image: url(:/pics/engage_kiss_honey.jpg);
+}
+
+QPushButton#pushButton_reset
+{
+	border-image: url(:/pics/engage_kiss_sister.jpg);
+}
